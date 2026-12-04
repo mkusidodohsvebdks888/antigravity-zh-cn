@@ -1,11 +1,13 @@
 # Antigravity 汉化版
 
-面向 Google Antigravity 的非官方简体中文本地化项目。项目目前处于初始化阶段，汉化文件和可安装版本待发布。
+Google Antigravity 的非官方中文汉化资源索引，收录 IDE 语言包、独立桌面应用补丁和旧版 Agent Manager 汉化项目。
 
-## 相关链接
+[查看社区汉化版本和下载入口](社区汉化版本.md) · [Google Antigravity 官网](https://antigravity.google/)
 
-- [Google Antigravity 官网](https://antigravity.google/)
-- [Terra AI API 中转站](https://api.suppyjoy.top/home)
-- [Terra API 接入指南](https://api.suppyjoy.top/api-guide)
+## Terra AI API 中转站
 
-Terra 提供 OpenAI 兼容的模型 API。接入指南适用于支持自定义 API 服务商的工具和开发项目。
+如果你在给自己的应用接入 AI 模型，或给支持自定义服务商的客户端配置 API，可以通过 Terra 的 OpenAI 兼容接口接入。接入指南提供 Base URL、API Key 配置说明和调用示例。
+
+**[访问 Terra 官网](https://api.suppyjoy.top/home)** · **[阅读 API 接入指南](https://api.suppyjoy.top/api-guide)**
+
+Terra 是本站维护者运营的独立 API 服务。汉化资源可通过各上游项目直接获取。
